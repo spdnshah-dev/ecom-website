@@ -43,7 +43,7 @@ export default async function ProductPage(props: PageProps<"/p/[id]">) {
       />
 
       <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-        <figure className="lg:sticky lg:top-36 lg:self-start">
+        <figure className="lg:sticky lg:top-48 lg:self-start">
           <div className="aspect-square overflow-hidden rounded-lg bg-surface p-8">
             <ProductImage
               src={product.image.url}
@@ -96,18 +96,10 @@ export default async function ProductPage(props: PageProps<"/p/[id]">) {
               </a>
               , {formatAsOf(CATALOG_AS_OF)}. Inclusive of all taxes.
             </p>
-            {product.verification === "search" && (
-              <p className="mt-1 text-sm text-muted">
-                Taken from a search result for this source and confirmed by a second, independent
-                search. Not checked on the page itself, so confirm before relying on it.
-              </p>
-            )}
-            {product.verification === "search-unchecked" && (
-              <p className="mt-1 text-sm text-muted">
-                Taken from a search result for this source. Not yet confirmed by a second search or
-                on the page itself, so confirm before relying on it.
-              </p>
-            )}
+            <p className="mt-1 text-sm text-muted">
+              Taken from a search result for this source and not checked on the page itself, so
+              confirm before relying on it.
+            </p>
             {product.notes && <p className="mt-1 text-sm text-muted">{product.notes}</p>}
           </div>
 

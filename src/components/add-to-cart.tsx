@@ -2,19 +2,18 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { cart, useCart, MAX_QTY } from "@/lib/cart";
+import { cart, useCartQty, MAX_QTY } from "@/lib/cart";
 import { CheckIcon } from "./icons";
 
 export function AddToCart({ id }: { id: string }) {
   const router = useRouter();
-  const line = useCart().find((l) => l.id === id);
-  const atMax = (line?.qty ?? 0) >= MAX_QTY;
+  const qty = useCartQty(id);
 
   return (
     <div className="flex flex-col gap-3 sm:flex-row">
       <button
         type="button"
-        disabled={atMax}
+        disabled={qty >= MAX_QTY}
         onClick={() => {
           cart.add(id);
           router.push("/cart");
@@ -23,13 +22,13 @@ export function AddToCart({ id }: { id: string }) {
       >
         Buy now
       </button>
-      {line ? (
+      {qty > 0 ? (
         <Link
           href="/cart"
           className="flex h-12 flex-1 items-center justify-center gap-2 rounded-lg border border-accent px-6 text-base font-medium text-accent hover:bg-accent/5"
         >
           <CheckIcon size={18} />
-          In cart ({line.qty}) — view cart
+          In cart ({qty}) — view cart
         </Link>
       ) : (
         <button

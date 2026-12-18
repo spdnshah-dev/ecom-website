@@ -1,30 +1,33 @@
 # Shopkart
 
-A demo Indian e-commerce store built with Next.js 16 (App Router, Cache Components) and Tailwind CSS 4.
+A demo Indian store for phones, laptops and tablets, built with Next.js 16 (App Router, Cache Components) and Tailwind CSS 4.
 
 ## Pages
 
 | Route | What it is |
 | --- | --- |
-| `/` | Home: category tiles, biggest discounts, a row per category |
-| `/c/[slug]` | Category page with brand and price filters and sorting (10 categories) |
-| `/p/[id]` | Product page: photo with credit, price with its source link, specs, add to cart |
+| `/` | Home: offer carousel, coupon strip, categories, price drops, coupon shelves, brands |
+| `/c/[slug]` | Category with brand and price filters and sorting |
+| `/p/[id]` | Product: photo with credit, price with its source, specs, add to cart |
 | `/search?q=` | Search across name, brand and specs |
-| `/cart` | Cart (stored in the browser's localStorage) |
-| `/checkout`, `/checkout/success` | Address form with validation and a mock order. Nothing is charged. |
+| `/cart` | Cart with coupon codes and automatic offers (saved in localStorage) |
+| `/checkout` | Address form with validation and a mock order. Nothing is charged. |
 | `/credits` | Every image licence and price source |
 
-## Catalogue data
+## Offers
 
-All products live in `src/data/catalog.json`. Each product records:
+All offers are defined in `src/lib/offers.ts` and applied by `applyOffers`, so the cart total always matches what the site advertises:
 
-- `mrp_inr`, `price_inr`, plus `price_source_name`, `price_source_url` and a verbatim `price_source_quote`
-- `specs`, an original `description`
-- `image`: a free-licence photo (Wikimedia Commons, Unsplash or Pexels) with `license`, `author`, `page_url`, and `exact_model` (false means a representative photo, labelled as such on the site)
+- `SHOPKART10`: 10% off carts above ₹20,000, up to ₹5,000
+- `TABLET2K`: ₹2,000 off when the cart has a tablet above ₹25,000
+- Laptop + tablet combo: ₹3,000 off automatically
+- Free delivery on every order
 
-No data is taken from Flipkart.
+## Catalogue
 
-**Status:** the live catalogue covers mobiles, laptops and tablets, 12 products each, sourced from search results and marked on each page as not cross-checked. The other 7 categories are kept in `catalog.json` with no products and are hidden from the site until products are added.
+`src/data/catalog.json` holds 36 products (12 each in mobiles, laptops and tablets). Each product records its MRP and selling price in INR with the source name, URL and the search-result text the price came from, plus specs, an original description and a Wikimedia Commons photo (`exact_model: false` means a representative photo, labelled on the site).
+
+Prices were collected from search results on 18 Dec 2026 and were not read on the source pages, so they may be out of date. No data comes from Flipkart.
 
 ## Develop
 

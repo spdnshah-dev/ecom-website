@@ -74,7 +74,7 @@ export function CategoryBrowser({ products }: { products: Product[] }) {
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[220px_minmax(0,1fr)]">
-      <aside aria-label="Filters" className="min-w-0 lg:sticky lg:top-36 lg:self-start">
+      <aside aria-label="Filters" className="min-w-0 lg:sticky lg:top-48 lg:self-start">
         <div className="flex items-center justify-between">
           <h2 className="text-sm font-semibold text-ink">Filters</h2>
           {filtered && (

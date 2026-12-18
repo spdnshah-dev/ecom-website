@@ -6,6 +6,10 @@ import { CartLink } from "./cart-link";
 export function Header() {
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-surface/95 backdrop-blur">
+      <p className="bg-ink px-4 py-2 text-center text-xs text-white sm:text-sm">
+        Extra 10% off with code <span className="font-semibold">SHOPKART10</span>
+        <span className="hidden sm:inline"> · Free delivery on every order</span>
+      </p>
       <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:gap-8 sm:px-6">
         <Link
           href="/"
@@ -27,7 +31,7 @@ export function Header() {
             id="site-search"
             name="q"
             type="search"
-            placeholder="Search phones, laptops, sneakers…"
+            placeholder="Search phones, laptops, tablets…"
             className="h-11 w-full rounded-lg border border-line bg-canvas pl-10 pr-3 text-[15px] text-ink placeholder:text-muted focus:border-accent focus:bg-surface focus:outline-none focus:ring-2 focus:ring-accent/20"
           />
         </form>

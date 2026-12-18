@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
-import { cart } from "@/lib/cart";
-import { Summary, totals, useCartItems } from "./cart-view";
+import { cart, useCartSummary } from "@/lib/cart";
+import { Summary } from "./cart-view";
 
 type Errors = Partial<Record<"name" | "phone" | "address" | "city" | "pincode", string>>;
 
@@ -22,11 +22,11 @@ function validate(data: FormData): Errors {
 
 export function CheckoutForm() {
   const router = useRouter();
-  const items = useCartItems();
+  const summary = useCartSummary();
   const [errors, setErrors] = useState<Errors>({});
   const [placing, setPlacing] = useState(false);
 
-  if (items.length === 0 && !placing) {
+  if (summary.items.length === 0 && !placing) {
     return (
       <div className="rounded-lg bg-surface px-6 py-20 text-center">
         <p className="text-lg font-medium text-ink">There&apos;s nothing to check out.</p>
@@ -36,8 +36,6 @@ export function CheckoutForm() {
       </div>
     );
   }
-
-  const t = totals(items);
 
   function onSubmit(ev: FormEvent<HTMLFormElement>) {
     ev.preventDefault();
@@ -53,7 +51,7 @@ export function CheckoutForm() {
     const order = `SK${String(Math.floor(Math.random() * 1e8)).padStart(8, "0")}`;
     sessionStorage.setItem(
       "shopkart-last-order",
-      JSON.stringify({ order, total: t.price, count: t.count, name: data.get("name") }),
+      JSON.stringify({ order, total: summary.total, count: summary.count, name: data.get("name") }),
     );
     cart.clear();
     router.push("/checkout/success");
@@ -97,9 +95,9 @@ export function CheckoutForm() {
         </p>
       </div>
 
-      <aside className="h-fit rounded-lg bg-surface p-6 lg:sticky lg:top-36">
+      <aside className="h-fit rounded-lg bg-surface p-6 lg:sticky lg:top-48">
         <h2 className="text-lg font-semibold text-ink">Order summary</h2>
-        <Summary {...t} />
+        <Summary summary={summary} />
         <button
           type="submit"
           disabled={placing}

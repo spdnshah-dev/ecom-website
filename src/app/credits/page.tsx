@@ -15,11 +15,10 @@ export default function CreditsPage() {
         each link for the exact licence and author. Where no free photo of the exact model exists, a
         representative photo is used and labelled. Prices come from search results citing the
         linked sources, collected on {formatAsOf(CATALOG_AS_OF)}, and were not read on the pages
-        themselves. Each product page says whether its price has also been confirmed by a second,
-        independent search.
+        themselves.
       </p>
 
-      {categories.filter((c) => c.products.length > 0).map((c) => (
+      {categories.map((c) => (
         <section key={c.slug} className="mt-12" aria-labelledby={`cr-${c.slug}`}>
           <h2 id={`cr-${c.slug}`} className="border-b border-line pb-2 text-xl font-semibold text-ink">
             {c.name}

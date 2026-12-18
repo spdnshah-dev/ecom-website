@@ -1,8 +1,8 @@
 import catalog from "@/data/catalog.json";
 
-export type Spec = { label: string; value: string };
+type Spec = { label: string; value: string };
 
-export type ProductImage = {
+type Photo = {
   url: string;
   page_url: string;
   license: string;
@@ -22,17 +22,12 @@ export type Product = {
   price_source_quote: string;
   specs: Spec[];
   description: string;
-  image: ProductImage;
+  image: Photo;
   notes?: string;
-  /**
-   * "search": price and specs taken from cited search results and confirmed by a second, independent search.
-   * "search-unchecked": taken from cited search results; the second search has not run yet.
-   */
-  verification?: "search" | "search-unchecked";
   category: string;
 };
 
-export type Category = {
+type Category = {
   slug: string;
   name: string;
   tagline: string;
@@ -53,13 +48,10 @@ const raw = catalog as RawCatalog;
 
 export const CATALOG_AS_OF = raw.asOf;
 
-// Categories without products are kept in catalog.json but not shown on the site.
-export const categories: Category[] = raw.categories
-  .filter((c) => c.products.length > 0)
-  .map((c) => ({
-    ...c,
-    products: c.products.map((p) => ({ ...p, category: c.slug })),
-  }));
+export const categories: Category[] = raw.categories.map((c) => ({
+  ...c,
+  products: c.products.map((p) => ({ ...p, category: c.slug })),
+}));
 
 export const allProducts: Product[] = categories.flatMap((c) => c.products);
 

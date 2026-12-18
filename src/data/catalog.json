@@ -1,0 +1,15 @@
+{
+  "asOf": "2026-12-18",
+  "categories": [
+    { "slug": "mobiles", "name": "Mobiles", "tagline": "Smartphones from Apple, Samsung, OnePlus, Google and more.", "products": [] },
+    { "slug": "laptops", "name": "Laptops", "tagline": "Thin-and-light, gaming and work laptops.", "products": [] },
+    { "slug": "tablets", "name": "Tablets", "tagline": "iPads, Android tablets and drawing slates.", "products": [] },
+    { "slug": "televisions", "name": "Televisions", "tagline": "Smart TVs from 32 to 75 inches.", "products": [] },
+    { "slug": "audio", "name": "Audio", "tagline": "Headphones, earbuds and Bluetooth speakers.", "products": [] },
+    { "slug": "wearables", "name": "Smartwatches & Wearables", "tagline": "Smartwatches and fitness bands.", "products": [] },
+    { "slug": "cameras", "name": "Cameras", "tagline": "Mirrorless, action and compact cameras.", "products": [] },
+    { "slug": "gaming", "name": "Gaming", "tagline": "Consoles, handhelds and controllers.", "products": [] },
+    { "slug": "kitchen-appliances", "name": "Kitchen Appliances", "tagline": "Mixers, air fryers, microwaves and kettles.", "products": [] },
+    { "slug": "footwear", "name": "Footwear", "tagline": "Sneakers and running shoes from the big brands.", "products": [] }
+  ]
+}

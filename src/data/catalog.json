@@ -1,15 +1,1660 @@
 {
   "asOf": "2026-12-18",
   "categories": [
-    { "slug": "mobiles", "name": "Mobiles", "tagline": "Smartphones from Apple, Samsung, OnePlus, Google and more.", "products": [] },
-    { "slug": "laptops", "name": "Laptops", "tagline": "Thin-and-light, gaming and work laptops.", "products": [] },
-    { "slug": "tablets", "name": "Tablets", "tagline": "iPads, Android tablets and drawing slates.", "products": [] },
-    { "slug": "televisions", "name": "Televisions", "tagline": "Smart TVs from 32 to 75 inches.", "products": [] },
-    { "slug": "audio", "name": "Audio", "tagline": "Headphones, earbuds and Bluetooth speakers.", "products": [] },
-    { "slug": "wearables", "name": "Smartwatches & Wearables", "tagline": "Smartwatches and fitness bands.", "products": [] },
-    { "slug": "cameras", "name": "Cameras", "tagline": "Mirrorless, action and compact cameras.", "products": [] },
-    { "slug": "gaming", "name": "Gaming", "tagline": "Consoles, handhelds and controllers.", "products": [] },
-    { "slug": "kitchen-appliances", "name": "Kitchen Appliances", "tagline": "Mixers, air fryers, microwaves and kettles.", "products": [] },
-    { "slug": "footwear", "name": "Footwear", "tagline": "Sneakers and running shoes from the big brands.", "products": [] }
+    {
+      "slug": "mobiles",
+      "name": "Mobiles",
+      "tagline": "Smartphones from Apple, Samsung, OnePlus, Google and more.",
+      "products": [
+        {
+          "id": "mobiles-apple-iphone-17-256gb",
+          "name": "Apple iPhone 17 (256GB)",
+          "brand": "Apple",
+          "mrp_inr": 82900,
+          "price_inr": 82900,
+          "price_source_name": "Inc42",
+          "price_source_url": "https://inc42.com/buzz/apple-unveils-iphone-17-series-in-india-to-start-at-inr-82900",
+          "price_source_quote": "Apple's iPhone 17 Series To Start At INR 82,900 In India",
+          "specs": [
+            {
+              "label": "Chip",
+              "value": "A19 chip with 6-core CPU (2 performance + 4 efficiency cores)"
+            },
+            {
+              "label": "Display",
+              "value": "6.3-inch OLED, 2622 x 1206, 460 ppi, 120Hz ProMotion"
+            },
+            {
+              "label": "Rear cameras",
+              "value": "48MP Fusion Main + 48MP Fusion Ultra Wide"
+            },
+            {
+              "label": "Front camera",
+              "value": "18MP Center Stage"
+            },
+            {
+              "label": "Durability",
+              "value": "IP68 (6 metres up to 30 minutes)"
+            }
+          ],
+          "description": "Apple's 2025 standard iPhone brings a 120Hz ProMotion display to the base model for the first time. It runs on the A19 chip and pairs two 48MP rear cameras with an 18MP Center Stage front camera. Storage now starts at 256GB.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPhone_17_(Lavender)_-_Backside.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:IPhone_17_(Lavender)_-_Backside.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": true,
+            "caption": "Apple iPhone 17 in Lavender, rear view"
+          },
+          "notes": "Launch price (September 2025). The base iPhone 17 starts at 256GB storage.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-samsung-galaxy-s25-12gb-256gb",
+          "name": "Samsung Galaxy S25 (12GB RAM, 256GB)",
+          "brand": "Samsung",
+          "mrp_inr": 84999,
+          "price_inr": 84999,
+          "price_source_name": "91mobiles",
+          "price_source_url": "https://www.91mobiles.com/hub/samsung-galaxy-s25-price-india-hiked-up-to-rs-12000/",
+          "price_source_quote": "The 12GB + 256GB Galaxy S25 now has a recommended list price of Rs 84,999, up from Rs 80,999.",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "6.2-inch AMOLED, 1080 x 2340, 120Hz"
+            },
+            {
+              "label": "Processor",
+              "value": "Snapdragon 8 Elite for Galaxy"
+            },
+            {
+              "label": "RAM",
+              "value": "12GB"
+            },
+            {
+              "label": "Rear cameras",
+              "value": "50MP main + 12MP ultrawide + 10MP 3x telephoto"
+            },
+            {
+              "label": "Battery",
+              "value": "4,000mAh"
+            },
+            {
+              "label": "Build",
+              "value": "IP68, Gorilla Glass Victus 2, aluminium frame"
+            }
+          ],
+          "description": "Samsung's compact 2025 flagship uses a custom Snapdragon 8 Elite chip and comes with 12GB RAM as standard. It has a 6.2-inch 120Hz AMOLED screen and a triple rear camera with 3x telephoto. The body is IP68-rated, with an aluminium frame.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galaxy_S25_Black.png?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Galaxy_S25_Black.png",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": true,
+            "caption": "Samsung Galaxy S25 in black"
+          },
+          "notes": "Revised list price after the August 2026 price hike. The launch price was Rs 80,999.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-oneplus-13-12gb-256gb",
+          "name": "OnePlus 13 (12GB RAM, 256GB)",
+          "brand": "OnePlus",
+          "mrp_inr": 69999,
+          "price_inr": 69999,
+          "price_source_name": "GSMArena",
+          "price_source_url": "https://m.gsmarena.com/oneplus_13_goes_on_open_sale_in_india_with_launch_offers-news-66040.php",
+          "price_source_quote": "the baseline 12/256GB version is priced at INR 69,999",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Snapdragon 8 Elite (Qualcomm Oryon CPU @4.32GHz)"
+            },
+            {
+              "label": "Display",
+              "value": "6.82-inch QHD+ LTPO, 120Hz, HDR10+"
+            },
+            {
+              "label": "RAM / Storage",
+              "value": "12GB LPDDR5X / 256GB UFS 4.0"
+            },
+            {
+              "label": "Main camera",
+              "value": "50MP Sony LYT-808"
+            },
+            {
+              "label": "Battery",
+              "value": "6,000mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "100W SUPERVOOC wired, 50W AIRVOOC wireless"
+            }
+          ],
+          "description": "OnePlus's 2025 flagship pairs the Snapdragon 8 Elite with a large 6.82-inch QHD+ LTPO display. A 6,000mAh battery supports 100W wired and 50W wireless charging. The main camera uses a 50MP Sony LYT-808 sensor.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OnePlus_13_back.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:OnePlus_13_back.jpg",
+            "license": "CC BY-SA 4.0",
+            "author": "See file page",
+            "exact_model": true,
+            "caption": "OnePlus 13 in Black Eclipse, rear view"
+          },
+          "notes": "Launch price (January 2025). Retail listings in late 2026 show lower prices.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-google-pixel-10-12gb-256gb",
+          "name": "Google Pixel 10 (12GB RAM, 256GB)",
+          "brand": "Google",
+          "mrp_inr": 79999,
+          "price_inr": 79999,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/462244/google-pixel-10-pixel-10-pro-pixel-10-pro-xl-price-india-specifications.html",
+          "price_source_quote": "Google Pixel 10, Pixel 10 Pro and Pixel 10 Pro XL announced; India price start at Rs. 79,999",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Google Tensor G5"
+            },
+            {
+              "label": "Display",
+              "value": "6.65-inch OLED, 1080 x 2424"
+            },
+            {
+              "label": "RAM / Storage",
+              "value": "12GB / 256GB"
+            },
+            {
+              "label": "Battery",
+              "value": "4,970mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "29W wired, 15W Qi2 wireless"
+            },
+            {
+              "label": "Software",
+              "value": "7 years of OS updates"
+            }
+          ],
+          "description": "Google's 2025 standard Pixel runs on the new Tensor G5 chip and supports Qi2 magnetic charging. It has a 6.65-inch OLED screen and a 4,970mAh battery. Google promises seven years of OS updates.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Google Pixel 10 Pro in Moonstone, rear view (sibling model, not the base Pixel 10)"
+          },
+          "notes": "Launch price (August 2025). Sold in India only as a single 12GB + 256GB variant.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-nothing-phone-3a-8gb-128gb",
+          "name": "Nothing Phone (3a) (8GB RAM, 128GB)",
+          "brand": "Nothing",
+          "mrp_inr": 24999,
+          "price_inr": 24999,
+          "price_source_name": "Business Standard",
+          "price_source_url": "https://www.business-standard.com/technology/tech-news/nothing-launches-phone-3a-series-watch-unboxing-check-price-offers-more-125030400774_1.html",
+          "price_source_quote": "The price for the Nothing Phone 3a starts at Rs 24,999 for the 8GB + 128GB model and goes up to Rs 26,999 for the 8GB + 256GB version.",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "6.77-inch, 120Hz"
+            },
+            {
+              "label": "Processor",
+              "value": "Qualcomm Snapdragon 7s Gen 3"
+            },
+            {
+              "label": "RAM / Storage",
+              "value": "8GB LPDDR4X / 128GB UFS 2.2"
+            },
+            {
+              "label": "Battery",
+              "value": "5,000mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "50W wired"
+            }
+          ],
+          "description": "A mid-range phone from Nothing with the brand's transparent Glyph design and a large 6.77-inch 120Hz display. It runs on the Snapdragon 7s Gen 3. A 5,000mAh battery supports 50W fast charging.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nothing_phone.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Nothing_phone.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "An earlier Nothing Phone model, not the Phone (3a)"
+          },
+          "notes": "Launch price (March 2025). The search tool returned this quote without naming its source page. It is attributed to the Business Standard result, which is a best match, so check it before publishing. Current listings vary.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-redmi-note-14-pro-5g-8gb-128gb",
+          "name": "Redmi Note 14 Pro 5G (8GB RAM, 128GB)",
+          "brand": "Xiaomi (Redmi)",
+          "mrp_inr": 21999,
+          "price_inr": 21999,
+          "price_source_name": "Xiaomi India (mi.com blog)",
+          "price_source_url": "https://www.mi.com/in/blog/smartphones/redmi-note-14-pro-5g/",
+          "price_source_quote": "₹21,999 for the 8GB+128GB variant",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "6.67-inch 3D curved AMOLED, 2400 x 1080"
+            },
+            {
+              "label": "Processor",
+              "value": "MediaTek Dimensity 7300 Ultra"
+            },
+            {
+              "label": "Main camera",
+              "value": "200MP with OIS"
+            },
+            {
+              "label": "Battery",
+              "value": "5,500mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "45W"
+            },
+            {
+              "label": "Protection",
+              "value": "Corning Gorilla Glass Victus 2"
+            }
+          ],
+          "description": "A mid-range Redmi with a curved 6.67-inch AMOLED screen protected by Gorilla Glass Victus 2. It uses the Dimensity 7300 Ultra chip and a 200MP main camera with OIS. A 5,500mAh battery supports 45W charging.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Redmi_Note_14_Pro%2B%E6%AD%A3%E9%9D%A2_-_2024-09-27.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Redmi_Note_14_Pro%2B%E6%AD%A3%E9%9D%A2_-_2024-09-27.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Redmi Note 14 Pro+, front view (sibling model)"
+          },
+          "notes": "Price from Xiaomi India's official blog. Croma's launch coverage listed Rs 23,999 for the same variant, so this may be a revised price.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-motorola-edge-60-fusion-8gb-256gb",
+          "name": "Motorola Edge 60 Fusion (8GB RAM, 256GB)",
+          "brand": "Motorola",
+          "mrp_inr": 22999,
+          "price_inr": 22999,
+          "price_source_name": "GSMArena",
+          "price_source_url": "https://m.gsmarena.com/motorola_edge_60_fusion_india_price_sale_date-news-67312.php",
+          "price_source_quote": "The Motorola Edge 60 Fusion starts at ₹22,999 for the 8GB + 256GB model and ₹24,999 for the 12GB + 256GB variant.",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "MediaTek Dimensity 7400"
+            },
+            {
+              "label": "Display",
+              "value": "6.7-inch 1.5K pOLED, 120Hz"
+            },
+            {
+              "label": "Battery",
+              "value": "5,500mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "68W"
+            },
+            {
+              "label": "Software",
+              "value": "Android 15"
+            },
+            {
+              "label": "Durability",
+              "value": "MIL-STD-810H, IP68 and IP69"
+            }
+          ],
+          "description": "A slim mid-ranger with a curved 6.7-inch 1.5K pOLED display, powered by the Dimensity 7400. It carries IP68/IP69 ratings and MIL-STD-810H certification. A 5,500mAh battery supports 68W charging.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorola_Edge_50_Neo.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Motorola_Edge_50_Neo.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Motorola Edge 50 Neo (earlier Edge model)"
+          },
+          "notes": "Launch price (April 2025). The search tool returned this quote without naming its source page. It is attributed to the GSMArena result, so check it before publishing.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-vivo-v50-8gb-128gb",
+          "name": "vivo V50 (8GB RAM, 128GB)",
+          "brand": "vivo",
+          "mrp_inr": 34999,
+          "price_inr": 34999,
+          "price_source_name": "Gizmochina",
+          "price_source_url": "https://www.gizmochina.com/2025/02/17/vivo-v50-debuts-in-india-with-a-sleek-design-and-a-6000mah-battery/",
+          "price_source_quote": "The Vivo V50 starts at ₹34,999 for the base model with 8GB RAM and 128GB storage.",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Snapdragon 7 Gen 3"
+            },
+            {
+              "label": "Display",
+              "value": "6.77-inch AMOLED, 120Hz"
+            },
+            {
+              "label": "RAM / Storage",
+              "value": "8GB LPDDR4X / 128GB UFS 2.2"
+            },
+            {
+              "label": "Battery",
+              "value": "6,000mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "90W wired"
+            },
+            {
+              "label": "Durability",
+              "value": "IP68 and IP69"
+            }
+          ],
+          "description": "vivo's camera-focused mid-ranger fits a 6,000mAh battery with 90W charging into a slim body. It runs on the Snapdragon 7 Gen 3 with a 6.77-inch 120Hz AMOLED screen. It is rated IP68 and IP69 against dust and water.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vivo_V7.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Vivo_V7.jpg",
+            "license": "CC BY-SA 4.0",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "vivo V7 (much older V-series model, not the V50)"
+          },
+          "notes": "Launch price (February 2025). Late-2026 aggregator prices conflict.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-oppo-reno-14-5g-8gb-256gb",
+          "name": "OPPO Reno 14 5G (8GB RAM, 256GB)",
+          "brand": "OPPO",
+          "mrp_inr": 39999,
+          "price_inr": 39999,
+          "price_source_name": "Digit",
+          "price_source_url": "https://www.digit.in/news/mobile-phones/oppo-reno-14-5g-diwali-edition-launched-in-india-check-price-and-specs.html",
+          "price_source_quote": "Rs 39,999 for the 8GB RAM and 256GB storage variant",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "6.59-inch 1.5K AMOLED, 120Hz"
+            },
+            {
+              "label": "Processor",
+              "value": "MediaTek Dimensity 8350"
+            },
+            {
+              "label": "Battery",
+              "value": "6,000mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "80W wired"
+            },
+            {
+              "label": "Main camera",
+              "value": "50MP"
+            },
+            {
+              "label": "Durability",
+              "value": "IP66, IP68 and IP69"
+            }
+          ],
+          "description": "A compact OPPO mid-premium phone with a 6.59-inch 1.5K AMOLED display and the Dimensity 8350 chip. It has a 6,000mAh battery with 80W charging. IP66/IP68/IP69 ratings give strong water and dust protection.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/OPPO_Reno_6_Pro%2B_back.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:OPPO_Reno_6_Pro%2B_back.jpg",
+            "license": "CC BY-SA 4.0",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "OPPO Reno 6 Pro+, rear view (earlier Reno model)"
+          },
+          "notes": "Price quoted in Digit's Diwali Edition report. The festive net price was Rs 36,999. Launched in India on 3 July 2025.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-iqoo-neo-10-8gb-128gb",
+          "name": "iQOO Neo 10 (8GB RAM, 128GB)",
+          "brand": "iQOO",
+          "mrp_inr": 31999,
+          "price_inr": 31999,
+          "price_source_name": "Gizmochina",
+          "price_source_url": "https://www.gizmochina.com/2025/05/26/iqoo-neo-10-launch-for-rs-31999/",
+          "price_source_quote": "iQOO Neo 10 starts at Rs 31,999 for the 8GB + 128GB variant",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Qualcomm Snapdragon 8s Gen 4"
+            },
+            {
+              "label": "Display",
+              "value": "6.78-inch 1260p AMOLED, 144Hz"
+            },
+            {
+              "label": "Battery",
+              "value": "7,000mAh"
+            },
+            {
+              "label": "Rear camera",
+              "value": "50MP Sony with OIS"
+            },
+            {
+              "label": "Front camera",
+              "value": "32MP"
+            }
+          ],
+          "description": "A performance-focused phone with the Snapdragon 8s Gen 4 and a 144Hz 6.78-inch AMOLED display. It fits a large 7,000mAh battery into a slim body. The main camera is a 50MP Sony sensor with OIS.",
+          "image": {
+            "url": "",
+            "page_url": "",
+            "license": "",
+            "author": "",
+            "exact_model": false,
+            "caption": ""
+          },
+          "notes": "Launch price (May 2025). Introductory offer price was Rs 29,999. The quote is attributed to the Gizmochina result, whose title matches this price. No free-licence photo of the phone was found.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-realme-14-pro-plus-5g-8gb-128gb",
+          "name": "realme 14 Pro+ 5G (8GB RAM, 128GB)",
+          "brand": "Realme",
+          "mrp_inr": 29999,
+          "price_inr": 29999,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://fonearena.com/blog/444298/realme-14-pro-plus-price-india-specifications.html",
+          "price_source_quote": "The 8GB + 128GB model is listed at ₹29,999",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "6.83-inch 1.5K curved OLED, 120Hz"
+            },
+            {
+              "label": "Processor",
+              "value": "Snapdragon 7s Gen 3"
+            },
+            {
+              "label": "Battery",
+              "value": "6,000mAh"
+            },
+            {
+              "label": "Charging",
+              "value": "80W wired"
+            },
+            {
+              "label": "Main camera",
+              "value": "50MP"
+            },
+            {
+              "label": "Durability",
+              "value": "IP66, IP68 and IP69"
+            }
+          ],
+          "description": "realme's 2025 upper mid-ranger has a curved 6.83-inch 1.5K OLED display and runs on the Snapdragon 7s Gen 3. It packs a 6,000mAh battery with 80W charging. Its IP66/IP68/IP69 ratings make it highly water resistant.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Realme_5_phone_image.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Realme_5_phone_image.jpg",
+            "license": "CC BY-SA 4.0",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "realme 5 (much older realme model, not the 14 Pro+)"
+          },
+          "notes": "Launch price (January 2025). This line is the search tool's summary, not a verbatim snippet. It is attributed to the FoneArena result, so check it before publishing. Business Today reported Rs 27,999 for the same variant.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "mobiles-samsung-galaxy-a56-5g-8gb-128gb",
+          "name": "Samsung Galaxy A56 5G (8GB RAM, 128GB)",
+          "brand": "Samsung",
+          "mrp_inr": 41999,
+          "price_inr": 41999,
+          "price_source_name": "Deccan Herald",
+          "price_source_url": "https://www.deccanherald.com/amp/story/technology%2Fgadgets%2Fsamsung-launches-galaxy-a56-a36-series-in-india-3429766",
+          "price_source_quote": "for Rs 41,999, Rs 44,999 and Rs 47,999",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Exynos 1580"
+            },
+            {
+              "label": "Display",
+              "value": "6.7-inch Super AMOLED, 120Hz"
+            },
+            {
+              "label": "Rear cameras",
+              "value": "50MP + 12MP ultra-wide + 5MP"
+            },
+            {
+              "label": "Front camera",
+              "value": "12MP"
+            },
+            {
+              "label": "Battery",
+              "value": "5,000mAh with 45W charging"
+            }
+          ],
+          "description": "Samsung's premium mid-range A-series phone for 2025, powered by the in-house Exynos 1580. It has a 6.7-inch 120Hz Super AMOLED screen and a 50MP triple rear camera. A 5,000mAh battery supports 45W charging.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Galaxy_A56_5G_2025.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A56_5G_2025.jpg",
+            "license": "CC BY-SA 4.0",
+            "author": "See file page",
+            "exact_model": true,
+            "caption": "Samsung Galaxy A56 5G, photographed in a store"
+          },
+          "notes": "Launch price (March 2025) for the 8GB + 128GB base model. Digit reported a later hike to about Rs 44,999 and an Amazon sale price of Rs 31,999 in 2026.",
+          "verification": "search-unchecked"
+        }
+      ]
+    },
+    {
+      "slug": "laptops",
+      "name": "Laptops",
+      "tagline": "Thin-and-light, gaming and work laptops.",
+      "products": [
+        {
+          "id": "laptops-apple-macbook-air-m4-13",
+          "name": "Apple MacBook Air 13-inch (M4, 2025) 16GB RAM / 256GB SSD",
+          "brand": "Apple",
+          "mrp_inr": 99900,
+          "price_inr": 99900,
+          "price_source_name": "Deccan Chronicle",
+          "price_source_url": "https://www.deccanchronicle.com/technology/apple-launches-macbook-air-with-m4-chip-starting-rs-15000-cheaper-than-m3-model-1865237",
+          "price_source_quote": "starts from Rs 99,900 for the 13-inch model, which is Rs 15,000 cheaper than the M3 MacBook Air",
+          "specs": [
+            {
+              "label": "Chip",
+              "value": "Apple M4, 10-core CPU, 8-core GPU"
+            },
+            {
+              "label": "Memory",
+              "value": "16GB unified memory"
+            },
+            {
+              "label": "Storage",
+              "value": "256GB SSD"
+            },
+            {
+              "label": "Display",
+              "value": "13.6-inch"
+            },
+            {
+              "label": "OS",
+              "value": "macOS"
+            }
+          ],
+          "description": "Apple's thin and fanless everyday laptop, refreshed in 2025 with the M4 chip. The base 13-inch model now starts with 16GB of memory and launched in India at a lower price than the M3 version it replaced.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MacBook_Air_(15-inch,_M4,_Silver).jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:MacBook_Air_(15-inch,_M4,_Silver).jpg",
+            "license": "CC0",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "MacBook Air 15-inch (M4, Silver) - the larger sibling of the 13-inch model"
+          },
+          "notes": "India launch price (March 2025); street prices have since dropped at some retailers.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-apple-macbook-pro-14-m5",
+          "name": "Apple MacBook Pro 14-inch (M5, 2025) 16GB RAM / 512GB SSD",
+          "brand": "Apple",
+          "mrp_inr": 169900,
+          "price_inr": 169900,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/466696/apple-macbook-pro-14-2025-m5-price-india-features.html",
+          "price_source_quote": "Apple updates MacBook Pro 14″ with M5 chip; India price starts at Rs. 1,69,900",
+          "specs": [
+            {
+              "label": "Chip",
+              "value": "Apple M5"
+            },
+            {
+              "label": "Memory",
+              "value": "16GB"
+            },
+            {
+              "label": "Storage",
+              "value": "512GB SSD"
+            },
+            {
+              "label": "Display",
+              "value": "14.2-inch Liquid Retina XDR, 3024 x 1964"
+            },
+            {
+              "label": "Ports",
+              "value": "MagSafe 3, two Thunderbolt 4, SDXC slot, HDMI, headphone jack"
+            }
+          ],
+          "description": "The entry 14-inch MacBook Pro, updated in October 2025 with Apple's M5 chip. It pairs a mini-LED Liquid Retina XDR screen with a wide port selection for creative and professional work.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple_Macbook_Pro_14%22_2021_-_Keyboard.png?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Apple_Macbook_Pro_14%22_2021_-_Keyboard.png",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Keyboard of the 2021 MacBook Pro 14-inch (earlier model with the same chassis design)"
+          },
+          "notes": "India launch price (October 2025) for the base configuration.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-dell-xps-13-2026-ultra7",
+          "name": "Dell XPS 13 (2026) Intel Core Ultra 7 Series 3, 16GB RAM / 512GB SSD",
+          "brand": "Dell",
+          "mrp_inr": 180990,
+          "price_inr": 180990,
+          "price_source_name": "91mobiles",
+          "price_source_url": "https://www.91mobiles.com/hub/dell-xps-13-launched-india-price-specifications/",
+          "price_source_quote": "Intel Core Ultra 7 Series 3, 16GB RAM, 512GB SSD at Rs 1,80,990",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Intel Core Ultra 7 355 (8 cores, up to 4.7GHz)"
+            },
+            {
+              "label": "Display",
+              "value": "13.4-inch 2.5K touch, 30-120Hz adaptive, 500 nits, 100% DCI-P3"
+            },
+            {
+              "label": "Memory / Storage",
+              "value": "16GB RAM / 512GB SSD"
+            },
+            {
+              "label": "Connectivity",
+              "value": "Wi-Fi 7, Bluetooth 6.0, two USB-C"
+            },
+            {
+              "label": "Build",
+              "value": "CNC aluminium, 12.7mm thick, about 1kg"
+            },
+            {
+              "label": "Battery",
+              "value": "Up to ~17 hours video streaming (claimed)"
+            }
+          ],
+          "description": "Dell's compact flagship ultrabook in its 2026 form, built around Intel's Core Ultra Series 3 chips. It has a 120Hz 2.5K touchscreen in an aluminium chassis that weighs about 1kg.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dell_XPS_13_9350.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Dell_XPS_13_9350.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Dell XPS 13 9350 (earlier XPS 13 generation)"
+          },
+          "notes": "India launch price for the base 16GB/512GB configuration; higher variants cost Rs 2,00,990 and Rs 2,41,990.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-dell-14-plus-ultra7-256v",
+          "name": "Dell 14 Plus (ODB1425020801RINU1) Intel Core Ultra 7 256V, 16GB RAM / 512GB SSD",
+          "brand": "Dell",
+          "mrp_inr": 118199,
+          "price_inr": 118199,
+          "price_source_name": "91mobiles",
+          "price_source_url": "https://www.91mobiles.com/dell-14-plus-odb1425020801rinu1-core-ultra-7-series-2-16-gb-512-gb-windows-11-laptop-price-in-india-169320",
+          "price_source_quote": "Rs. 118,199. It is at dell.com.",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Intel Core Ultra 7 256V (8 cores, up to 4.8GHz)"
+            },
+            {
+              "label": "NPU",
+              "value": "47 TOPS"
+            },
+            {
+              "label": "Memory",
+              "value": "16GB RAM"
+            },
+            {
+              "label": "Storage",
+              "value": "512GB SSD"
+            },
+            {
+              "label": "Display",
+              "value": "14-inch"
+            }
+          ],
+          "description": "A mainstream 14-inch Dell laptop from the 2025 Plus lineup, which replaced the Inspiron Plus range. This variant uses Intel's Lunar Lake Core Ultra 7 256V chip with a 47 TOPS NPU for Copilot+ AI features.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dell_Inspiron_7472.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Dell_Inspiron_7472.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Dell Inspiron 14 7472 (older 14-inch Dell Inspiron, predecessor line)"
+          },
+          "notes": "Listed price for this SKU on 91mobiles, attributed to dell.com. Dell's own page has shown other figures for the DB14250 family, and the lineup starts at Rs 1,15,799.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-hp-omnibook-5-14-snapdragon",
+          "name": "HP OmniBook 5 14-inch (Snapdragon X Plus X1-26-100, 16GB RAM, 2K OLED)",
+          "brand": "HP",
+          "mrp_inr": 75999,
+          "price_inr": 75999,
+          "price_source_name": "Business Standard",
+          "price_source_url": "https://www.business-standard.com/technology/gadgets/hp-launches-omnibook-5-and-3-series-ai-laptops-in-india-price-specs-125070700345_1.html",
+          "price_source_quote": "HP OmniBook 5, powered by Qualcomm Snapdragon X Plus X1-26-100 processor is priced at Rs 75,999",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Qualcomm Snapdragon X Plus X1-26-100"
+            },
+            {
+              "label": "Display",
+              "value": "14-inch 2K (1920x1200) OLED, 300 nits"
+            },
+            {
+              "label": "Memory",
+              "value": "16GB LPDDR5x"
+            },
+            {
+              "label": "Storage",
+              "value": "512GB / 1TB PCIe Gen4 NVMe SSD depending on configuration"
+            },
+            {
+              "label": "Battery",
+              "value": "Rated up to 34 hours"
+            }
+          ],
+          "description": "A thin 14-inch Copilot+ laptop with an ARM-based Snapdragon X chip and an OLED screen. HP built it for long battery life in everyday productivity work.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HP_OmniBook_X.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:HP_OmniBook_X.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "HP OmniBook X (2024 Snapdragon OmniBook, a related model)"
+          },
+          "notes": "India launch price (July 2025). The launch report does not tie the price to a storage size; retailers sell 512GB and 1TB versions.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-hp-victus-15-ryzen9-rtx4060",
+          "name": "HP Victus 15 (fb3025AX) AMD Ryzen 9 8945HS, RTX 4060",
+          "brand": "HP",
+          "mrp_inr": 112990,
+          "price_inr": 112990,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/446330/hp-victus-15-2025-price-india-features.html",
+          "price_source_quote": "HP launched the Victus 15 gaming laptop in India on February 17, 2025, and it was available on Amazon at a starting price of Rs. 1,12,990.",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "AMD Ryzen 9 8945HS with NPU"
+            },
+            {
+              "label": "Graphics",
+              "value": "NVIDIA RTX 4060 8GB GDDR6"
+            },
+            {
+              "label": "Display",
+              "value": "15.6-inch Full HD IPS, 144Hz"
+            },
+            {
+              "label": "Battery",
+              "value": "70Wh"
+            },
+            {
+              "label": "Weight",
+              "value": "2.29kg"
+            }
+          ],
+          "description": "A mid-range 15.6-inch gaming laptop that pairs a Ryzen 9 processor with an RTX 4060 GPU. It has a 144Hz display and a full-size backlit keyboard with a number pad.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HP_Victus_15_gaming_laptop_side_view.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:HP_Victus_15_gaming_laptop_side_view.jpg",
+            "license": "CC0",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "HP Victus 15 gaming laptop, side view (a Ryzen 7 / RTX 4070 configuration)"
+          },
+          "notes": "India launch price (February 2025) for the base fb3025AX model.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-lenovo-ideapad-slim-5-gen10-16",
+          "name": "Lenovo IdeaPad Slim 5 Gen 10 16-inch (AMD Ryzen AI 7 350, 2.8K OLED)",
+          "brand": "Lenovo",
+          "mrp_inr": 91990,
+          "price_inr": 91990,
+          "price_source_name": "Gizbot",
+          "price_source_url": "https://www.gizbot.com/laptop/news/lenovo-ideapad-slim-5-gen-10-launch-india-011-110355.html",
+          "price_source_quote": "the 16-inch model with a 2.8K OLED display and Ryzen AI 7 350 is priced at ₹91,990",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "AMD Ryzen AI 7 350 (Zen 5, RDNA 3.5 graphics)"
+            },
+            {
+              "label": "NPU",
+              "value": "XDNA 2, up to 55 TOPS"
+            },
+            {
+              "label": "Display",
+              "value": "16-inch 2.8K (2880 x 1800) OLED, 120Hz"
+            },
+            {
+              "label": "Memory / Storage",
+              "value": "Up to 32GB DDR5 / up to 1TB M.2 SSD"
+            },
+            {
+              "label": "Camera",
+              "value": "FHD IR camera with privacy shutter"
+            }
+          ],
+          "description": "A slim 16-inch OLED laptop from Lenovo's 2025 IdeaPad range, powered by AMD's Ryzen AI 300 series. It is built for everyday productivity and on-device AI features.",
+          "image": {
+            "url": "",
+            "page_url": "",
+            "license": "",
+            "author": "",
+            "exact_model": false,
+            "caption": ""
+          },
+          "notes": "India launch price (February 2025). The source does not state RAM and storage for this price.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-lenovo-legion-5-2025-rtx5050",
+          "name": "Lenovo Legion 5 (2025) 15AHP10 83M00073IN Ryzen 7 260, RTX 5050, 16GB RAM / 1TB SSD",
+          "brand": "Lenovo",
+          "mrp_inr": 192390,
+          "price_inr": 137490,
+          "price_source_name": "Digit",
+          "price_source_url": "https://www.digit.in/news/laptops/lenovo-legion-5-launched-in-india-with-nvidia-rtx-5050-amd-ryzen-7-all-you-need-to-know.html",
+          "price_source_quote": "Lenovo has priced the Legion 5 (2025) at Rs 1,37,490 for the 16GB and 1TB variant. The MRP is listed as Rs 1,92,390",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "AMD Ryzen 7 260 (8 cores, 16 threads, up to 5.1GHz)"
+            },
+            {
+              "label": "Graphics",
+              "value": "NVIDIA GeForce RTX 5050"
+            },
+            {
+              "label": "Memory / Storage",
+              "value": "16GB RAM / 1TB SSD"
+            },
+            {
+              "label": "Display",
+              "value": "15.3-inch WUXGA, 165Hz"
+            },
+            {
+              "label": "Battery",
+              "value": "80Wh"
+            }
+          ],
+          "description": "A 2025 Legion gaming laptop that pairs AMD's Ryzen 7 260 with an RTX 50-series GPU. It has a 15.3-inch 165Hz screen and a large 80Wh battery.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lenovo_Legion_Y520_(1).jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Lenovo_Legion_Y520_(1).jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Lenovo Legion Y520 (earlier Legion gaming laptop)"
+          },
+          "notes": "Launch selling price Rs 1,37,490 against an MRP of Rs 1,92,390 (November 2025).",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-asus-zenbook-14-oled-um3406ka",
+          "name": "ASUS Zenbook 14 OLED (UM3406KA) Ryzen AI 5 340, 16GB RAM / 512GB SSD",
+          "brand": "ASUS",
+          "mrp_inr": 89990,
+          "price_inr": 86990,
+          "price_source_name": "Business Today",
+          "price_source_url": "https://www.businesstoday.in/technology/news/story/asus-zenbook-14-oled-launched-in-india-amd-ryzen-ai-5-premium-design-at-rs-86990-484048-2025-07-10",
+          "price_source_quote": "Asus Zenbook 14 OLED launched in India: AMD Ryzen AI 5, premium design at Rs 86,990",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "AMD Ryzen AI 5 340"
+            },
+            {
+              "label": "Memory",
+              "value": "16GB LPDDR5X"
+            },
+            {
+              "label": "Storage",
+              "value": "512GB SSD"
+            },
+            {
+              "label": "Display",
+              "value": "14-inch OLED"
+            }
+          ],
+          "description": "A light 14-inch premium ultrabook with an OLED screen and AMD's Ryzen AI 5 340 chip. ASUS launched it in India as an Amazon Prime Day special.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ASUS_ZenBook_UX334_20190601.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:ASUS_ZenBook_UX334_20190601.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "ASUS ZenBook 14 UX334 (2019, earlier ZenBook 14 model)"
+          },
+          "notes": "Launch price Rs 86,990; regular price reported as Rs 89,990 on the ASUS store and Amazon India.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-asus-rog-strix-g16-g615-rtx5050",
+          "name": "ASUS ROG Strix G16 (2025) G615JHR-S5005WS Core i7-14650HX, RTX 5050",
+          "brand": "ASUS",
+          "mrp_inr": 159990,
+          "price_inr": 159990,
+          "price_source_name": "Business Standard",
+          "price_source_url": "https://www.business-standard.com/technology/gadgets/asus-tuf-f16-rog-strix-g16-laptops-nvidia-rtx-5050-launched-price-in-india-specifications-125062500398_1.html",
+          "price_source_quote": "The G615 with RTX 5050 launched at Rs 159,990 onwards",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Intel Core i7-14650HX"
+            },
+            {
+              "label": "Graphics",
+              "value": "NVIDIA RTX 5050 8GB"
+            },
+            {
+              "label": "Display",
+              "value": "16-inch 2.5K 240Hz ROG Nebula, 100% DCI-P3, 500 nits"
+            },
+            {
+              "label": "Memory",
+              "value": "16GB DDR5"
+            }
+          ],
+          "description": "ASUS's mainstream ROG gaming laptop for 2025 with a fast 240Hz 2.5K display. This is the entry RTX 5050 configuration with an Intel Core i7 HX processor.",
+          "image": {
+            "url": "",
+            "page_url": "",
+            "license": "",
+            "author": "",
+            "exact_model": false,
+            "caption": ""
+          },
+          "notes": "India launch price (June 2025).",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-acer-nitro-v-15-i5-rtx5050",
+          "name": "Acer Nitro V 15 (ANV15-52) Core i5-13420H, RTX 5050, 16GB RAM / 512GB SSD",
+          "brand": "Acer",
+          "mrp_inr": 89999,
+          "price_inr": 89999,
+          "price_source_name": "Digit",
+          "price_source_url": "https://www.digit.in/news/laptops/acer-nitro-v-15-with-50-series-gpu-launches-in-india-price-starts-from-rs-89999.html",
+          "price_source_quote": "Acer Nitro V 15 with 50 series GPU launches in India, price starts from Rs 89,999",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Intel Core i5-13420H"
+            },
+            {
+              "label": "Graphics",
+              "value": "NVIDIA GeForce RTX 5050 8GB GDDR7"
+            },
+            {
+              "label": "Memory / Storage",
+              "value": "16GB RAM / 512GB SSD"
+            },
+            {
+              "label": "Display",
+              "value": "15.6-inch Full HD IPS, 165Hz, 100% sRGB"
+            },
+            {
+              "label": "Weight",
+              "value": "2.11kg"
+            }
+          ],
+          "description": "An entry-level gaming laptop that puts an RTX 50-series GPU in a budget 15.6-inch chassis. It has a 165Hz Full HD screen and an amber backlit keyboard.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Acer_Nitro_5.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Acer_Nitro_5.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Acer Nitro 5 (earlier Acer Nitro gaming laptop)"
+          },
+          "notes": "India launch price (September 2025) for the i5 variant; the i7 variant launched at Rs 99,999.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "laptops-msi-cyborg-15-rtx5050",
+          "name": "MSI Cyborg 15 (Intel Core 7 240H, RTX 5050, 16GB RAM)",
+          "brand": "MSI",
+          "mrp_inr": 99990,
+          "price_inr": 99990,
+          "price_source_name": "Digit",
+          "price_source_url": "https://www.digit.in/news/laptops/msi-india-launches-cyborg-series-laptops-at-99990-with-intel-core-7-240h-rtx-5050-gpu-16gb-ram-higher-rtx-5060-and-5070-variants-also-unveiled.html",
+          "price_source_quote": "msi india launches cyborg series laptops at 99990 with intel core 7 240h rtx 5050 gpu 16gb ram higher rtx 5060 and 5070 variants also unveiled",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Intel Core 7 240H (10 cores, 16 threads, up to 5.2GHz)"
+            },
+            {
+              "label": "Graphics",
+              "value": "NVIDIA RTX 5050 8GB GDDR7"
+            },
+            {
+              "label": "Memory",
+              "value": "16GB DDR5-5600, upgradable"
+            },
+            {
+              "label": "Storage",
+              "value": "512GB NVMe PCIe Gen4 SSD"
+            },
+            {
+              "label": "Display",
+              "value": "15.6-inch FHD (1920x1080), 144Hz, IPS-level"
+            }
+          ],
+          "description": "MSI's futuristic-styled budget gaming laptop, refreshed in 2025 with RTX 50-series graphics. This entry configuration pairs an Intel Core 7 240H with an RTX 5050.",
+          "image": {
+            "url": "",
+            "page_url": "",
+            "license": "",
+            "author": "",
+            "exact_model": false,
+            "caption": ""
+          },
+          "notes": "India launch price (June/July 2025); Smartprix reported Rs 99,900, a small discrepancy. Memory, storage and display specs come from MSI's spec sheet and FoneArena coverage of the RTX 5050 India model (Cyborg 15 Max C2WE-105IN).",
+          "verification": "search-unchecked"
+        }
+      ]
+    },
+    {
+      "slug": "tablets",
+      "name": "Tablets",
+      "tagline": "iPads, Android tablets and drawing slates.",
+      "products": [
+        {
+          "id": "tablets-apple-ipad-a16-128gb-wifi",
+          "name": "Apple iPad (A16) 11-inch Wi-Fi 128GB",
+          "brand": "Apple",
+          "mrp_inr": 34900,
+          "price_inr": 34900,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/?p=448061",
+          "price_source_quote": "Apple introduces new iPad with A16 chip, more storage; India price starts at Rs. 34,900",
+          "specs": [
+            {
+              "label": "Chip",
+              "value": "Apple A16"
+            },
+            {
+              "label": "Display",
+              "value": "27.59 cm (11-inch) Liquid Retina"
+            },
+            {
+              "label": "Storage",
+              "value": "128GB"
+            },
+            {
+              "label": "Connectivity",
+              "value": "Wi-Fi"
+            },
+            {
+              "label": "Colours",
+              "value": "Blue, Pink, Silver, Yellow"
+            }
+          ],
+          "description": "Apple's entry-level iPad for 2025, updated with the A16 chip. Storage now starts at 128GB, double the old base model, and the launch price did not go up. It comes in four colours.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPad_(A16)_backside.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:IPad_(A16)_backside.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": true,
+            "caption": "Apple iPad (A16), back view"
+          },
+          "notes": "Launch price. 256GB is Rs 44,900 and 512GB is Rs 64,900. Retail prices vary.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-apple-ipad-air-m4-11-128gb-wifi",
+          "name": "Apple iPad Air 11-inch (M4, 2026) Wi-Fi 128GB",
+          "brand": "Apple",
+          "mrp_inr": 64900,
+          "price_inr": 64900,
+          "price_source_name": "Free Press Journal",
+          "price_source_url": "https://www.freepressjournal.in/tech/ipad-air-2026-with-new-m4-processor-launched-in-india-priced-starting-at-64900",
+          "price_source_quote": "iPad Air 2026 With New M4 Processor Launched In India, Priced Starting At ₹64,900",
+          "specs": [
+            {
+              "label": "Chip",
+              "value": "Apple M4"
+            },
+            {
+              "label": "RAM",
+              "value": "12GB"
+            },
+            {
+              "label": "Display",
+              "value": "11-inch"
+            },
+            {
+              "label": "Storage",
+              "value": "128GB"
+            },
+            {
+              "label": "Software",
+              "value": "iPadOS 26"
+            },
+            {
+              "label": "Connectivity",
+              "value": "Wi-Fi 7"
+            }
+          ],
+          "description": "The 2026 iPad Air moves to the M4 chip with 12GB of RAM. Apple says it is up to 30% faster than the M3 model. Magic Keyboard and Apple Pencil Pro are sold separately.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPad_Air_11-inch_(M3).jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:IPad_Air_11-inch_(M3).jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "iPad Air 11-inch (M3), the previous model with the same design"
+          },
+          "notes": "Launch price, March 2026. 256GB is Rs 74,900.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-apple-ipad-pro-m5-11-256gb-wifi",
+          "name": "Apple iPad Pro 11-inch (M5) Wi-Fi 256GB, Standard Glass",
+          "brand": "Apple",
+          "mrp_inr": 99900,
+          "price_inr": 99900,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/?p=466714",
+          "price_source_quote": "Apple introduces new iPad Pro 11″ / 13″ with M5 chip, faster charging; India price starts at Rs. 99900",
+          "specs": [
+            {
+              "label": "Chip",
+              "value": "Apple M5"
+            },
+            {
+              "label": "Display",
+              "value": "11-inch Ultra Retina XDR, 120Hz"
+            },
+            {
+              "label": "Peak brightness",
+              "value": "1,600 nits"
+            },
+            {
+              "label": "Storage",
+              "value": "256GB"
+            },
+            {
+              "label": "Connectivity",
+              "value": "Wi-Fi"
+            }
+          ],
+          "description": "Apple's top tablet, built around the M5 chip with faster charging. The 11-inch Ultra Retina XDR screen runs at 120Hz and peaks at 1,600 nits.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPad_Pro_11-inch_backside.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:IPad_Pro_11-inch_backside.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "iPad Pro 11-inch, back view (generation not confirmed)"
+          },
+          "notes": "Launch price, the 256GB base model. Wi-Fi + Cellular starts at Rs 1,19,900.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-apple-ipad-mini-a17-pro-128gb-wifi",
+          "name": "Apple iPad mini (A17 Pro) Wi-Fi 128GB",
+          "brand": "Apple",
+          "mrp_inr": 49900,
+          "price_inr": 49900,
+          "price_source_name": "Business Standard",
+          "price_source_url": "https://business-standard.com/technology/gadgets/ipad-mini-launches-with-apple-intelligence-ready-a17-pro-know-price-specs-124101600187_1.html",
+          "price_source_quote": "the new iPad mini starts at Rs 49,900 and is now available for pre-order in India",
+          "specs": [
+            {
+              "label": "Chip",
+              "value": "A17 Pro"
+            },
+            {
+              "label": "Display",
+              "value": "21.08 cm (8.3-inch) Liquid Retina"
+            },
+            {
+              "label": "Storage",
+              "value": "128GB"
+            },
+            {
+              "label": "Connectivity",
+              "value": "Wi-Fi 6E"
+            },
+            {
+              "label": "Stylus",
+              "value": "Supports Apple Pencil Pro and Apple Pencil (USB-C)"
+            }
+          ],
+          "description": "A compact 8.3-inch iPad that uses the A17 Pro chip from the iPhone 15 Pro and supports Apple Intelligence. It works with Apple Pencil Pro.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ipad_Mini.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Ipad_Mini.jpg",
+            "license": "Free licence (see file page)",
+            "author": "KK IN HK",
+            "exact_model": false,
+            "caption": "An iPad mini (generation not stated)"
+          },
+          "notes": "Launch price, October 2024. Wi-Fi + Cellular 128GB is Rs 64,900.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-samsung-galaxy-tab-s11-12-128-wifi",
+          "name": "Samsung Galaxy Tab S11 Wi-Fi 12GB + 128GB",
+          "brand": "Samsung",
+          "mrp_inr": 80999,
+          "price_inr": 80999,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/463625/samsung-galaxy-tab-s11-price-india-features.html",
+          "price_source_quote": "Galaxy Tab S11 12GB + 128GB Wi-Fi – Rs. 80,999",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "11-inch, 1600 x 2560"
+            },
+            {
+              "label": "Processor",
+              "value": "MediaTek Dimensity 9400+"
+            },
+            {
+              "label": "Memory",
+              "value": "12GB RAM + 128GB"
+            },
+            {
+              "label": "Battery",
+              "value": "8,400 mAh"
+            },
+            {
+              "label": "OS",
+              "value": "Android 16"
+            },
+            {
+              "label": "Cameras",
+              "value": "13MP rear, 12MP front"
+            }
+          ],
+          "description": "Samsung's 2025 flagship 11-inch tablet, powered by a MediaTek Dimensity 9400+. It runs Android 16 and supports Wi-Fi 6E and Bluetooth 5.4.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Galaxy_Tab_S5e.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S5e.jpg",
+            "license": "CC BY-SA 4.0",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Samsung Galaxy Tab S5e (earlier Galaxy Tab S model)"
+          },
+          "notes": "Launch price, September 2025. The source of the quoted line was not named in the search output, so it is attributed to the FoneArena launch report. SamMobile reported in July 2026 that Samsung raised this variant from Rs 91,999 to Rs 1,01,999.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-samsung-galaxy-tab-s10-fe-8-128-wifi",
+          "name": "Samsung Galaxy Tab S10 FE Wi-Fi 8GB + 128GB",
+          "brand": "Samsung",
+          "mrp_inr": 42999,
+          "price_inr": 42999,
+          "price_source_name": "Samsung Newsroom India",
+          "price_source_url": "https://news.samsung.com/in/samsung-launches-galaxy-tab-s10fe-series-in-india-starting-at-inr-42999",
+          "price_source_quote": "Samsung Launches Galaxy Tab S10FE Series in India, Starting at INR 42999",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "10.9-inch 90Hz LCD"
+            },
+            {
+              "label": "Processor",
+              "value": "Exynos 1580"
+            },
+            {
+              "label": "Memory",
+              "value": "8GB RAM + 128GB"
+            },
+            {
+              "label": "Battery",
+              "value": "8,000 mAh, 45W charging"
+            },
+            {
+              "label": "Durability",
+              "value": "IP68"
+            },
+            {
+              "label": "OS",
+              "value": "Android 15"
+            }
+          ],
+          "description": "A mid-range Galaxy Tab from 2025 with an Exynos 1580 chip and a 10.9-inch 90Hz screen. It is IP68 rated and has an 8,000 mAh battery.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Galaxy_Tab_S5e.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_S5e.jpg",
+            "license": "CC BY-SA 4.0",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Samsung Galaxy Tab S5e (earlier Galaxy Tab S model)"
+          },
+          "notes": "Launch price, April 2025. Later retail listings were higher.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-samsung-galaxy-tab-a11-4-64-wifi",
+          "name": "Samsung Galaxy Tab A11 Wi-Fi 4GB + 64GB",
+          "brand": "Samsung",
+          "mrp_inr": 12999,
+          "price_inr": 12999,
+          "price_source_name": "91mobiles",
+          "price_source_url": "https://www.91mobiles.com/hub/samsung-galaxy-tab-a11-launched-india-price-specifications-release-date/",
+          "price_source_quote": "starts at Rs 12,999 for the Wi-Fi only 4 GB + 64 GB option",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "8.7-inch, 90Hz"
+            },
+            {
+              "label": "Processor",
+              "value": "MediaTek Helio G99"
+            },
+            {
+              "label": "Memory",
+              "value": "4GB RAM + 64GB, microSD up to 2TB"
+            },
+            {
+              "label": "Battery",
+              "value": "5,100 mAh"
+            },
+            {
+              "label": "OS",
+              "value": "Android 15 (One UI)"
+            }
+          ],
+          "description": "A budget 8.7-inch Samsung tablet for streaming and study. It uses a Helio G99 chip and takes microSD cards up to 2TB.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Galaxy_Tab_A9%2B_tablet.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Tab_A9%2B_tablet.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Samsung Galaxy Tab A9+ (earlier Galaxy Tab A model)"
+          },
+          "notes": "Launch price. The source of the quoted line was not named in the search output, so it is attributed to the 91mobiles launch report.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-oneplus-pad-3-12-256",
+          "name": "OnePlus Pad 3 12GB + 256GB",
+          "brand": "OnePlus",
+          "mrp_inr": 47999,
+          "price_inr": 47999,
+          "price_source_name": "91mobiles",
+          "price_source_url": "https://www.91mobiles.com/hub/oneplus-pad-3-starts-at-rs-47999-pc-like-performance-with-snapdragon-8-elite/",
+          "price_source_quote": "OnePlus Pad 3 starts at Rs 47,999; aims to deliver PC-like performance with Snapdragon 8 Elite chip",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Snapdragon 8 Elite"
+            },
+            {
+              "label": "Display",
+              "value": "13.2-inch LCD, 144Hz"
+            },
+            {
+              "label": "Memory",
+              "value": "12GB RAM + 256GB"
+            },
+            {
+              "label": "Battery",
+              "value": "12,140 mAh, 80W charging"
+            },
+            {
+              "label": "Cameras",
+              "value": "13MP rear, 8MP front"
+            }
+          ],
+          "description": "OnePlus's flagship tablet, with a large 13.2-inch 144Hz screen and a Snapdragon 8 Elite chip. It has a 12,140 mAh battery with 80W charging.",
+          "image": {
+            "url": "",
+            "page_url": "",
+            "license": "",
+            "author": "",
+            "exact_model": false,
+            "caption": ""
+          },
+          "notes": "Launch price, September 2025. 12GB + 512GB is Rs 52,999.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-oneplus-pad-lite-6-128-wifi",
+          "name": "OnePlus Pad Lite Wi-Fi 6GB + 128GB",
+          "brand": "OnePlus",
+          "mrp_inr": 15999,
+          "price_inr": 15999,
+          "price_source_name": "Business Today",
+          "price_source_url": "https://www.businesstoday.in/amp/technology/news/story/oneplus-pad-lite-with-11-inch-display-9340mah-battery-launched-check-features-pricing-485895-2025-07-23",
+          "price_source_quote": "The OnePlus Pad Lite starts at Rs 15,999 for the base 6 GB RAM and 128 GB storage Wi-Fi only variant.",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "11-inch 90Hz LCD"
+            },
+            {
+              "label": "Processor",
+              "value": "MediaTek Helio G100"
+            },
+            {
+              "label": "Memory",
+              "value": "6GB RAM + 128GB (UFS 2.2)"
+            },
+            {
+              "label": "Battery",
+              "value": "9,340 mAh, 33W charging"
+            },
+            {
+              "label": "OS",
+              "value": "OxygenOS based on Android 15"
+            }
+          ],
+          "description": "An affordable 11-inch OnePlus tablet with a Helio G100 chip and a 9,340 mAh battery. It suits video, browsing and light study.",
+          "image": {
+            "url": "",
+            "page_url": "",
+            "license": "",
+            "author": "",
+            "exact_model": false,
+            "caption": ""
+          },
+          "notes": "Launch price, July 2025. The source of the quoted line was not named in the search output, so it is attributed to the Business Today launch report. Bank offers lowered the effective price to Rs 12,999 at launch.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-xiaomi-pad-7-8-128",
+          "name": "Xiaomi Pad 7 8GB + 128GB",
+          "brand": "Xiaomi",
+          "mrp_inr": 27999,
+          "price_inr": 27999,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/443958/xiaomi-pad-7-price-india-specifications.html",
+          "price_source_quote": "Xiaomi Pad 7 with 11.2″ 3.2K 144Hz display, Snapdragon 7+ Gen 3 launched in India starting at Rs. 27,999",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "Snapdragon 7+ Gen 3"
+            },
+            {
+              "label": "Display",
+              "value": "11.2-inch 3.2K, 144Hz, HDR10"
+            },
+            {
+              "label": "Memory",
+              "value": "8GB RAM + 128GB (UFS 3.1)"
+            },
+            {
+              "label": "Battery",
+              "value": "8,850 mAh"
+            },
+            {
+              "label": "OS",
+              "value": "Xiaomi HyperOS 2 (Android 15)"
+            }
+          ],
+          "description": "A mid-range Xiaomi tablet with a sharp 11.2-inch 3.2K 144Hz screen and a Snapdragon 7+ Gen 3 chip. It supports a keyboard and stylus accessory.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mi_pad_on_2.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Mi_pad_on_2.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Xiaomi Mi Pad (earlier Xiaomi tablet)"
+          },
+          "notes": "Launch price, January 2025. 12GB + 256GB is Rs 30,999.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-redmi-pad-2-4-128-wifi",
+          "name": "Redmi Pad 2 Wi-Fi 4GB + 128GB",
+          "brand": "Xiaomi (Redmi)",
+          "mrp_inr": 13999,
+          "price_inr": 13999,
+          "price_source_name": "FoneArena",
+          "price_source_url": "https://www.fonearena.com/blog/456604/redmi-pad-2-price-india-specifications.html",
+          "price_source_quote": "REDMI Pad 2 with 11″ 2.5K 90Hz display, 4G calling, quad speakers, Dolby Atmos launched in India starting at Rs. 13,999",
+          "specs": [
+            {
+              "label": "Display",
+              "value": "11-inch 2.5K, 90Hz"
+            },
+            {
+              "label": "Processor",
+              "value": "MediaTek Helio G100 Ultra"
+            },
+            {
+              "label": "Memory",
+              "value": "4GB RAM + 128GB"
+            },
+            {
+              "label": "Battery",
+              "value": "9,000 mAh"
+            },
+            {
+              "label": "Cameras",
+              "value": "8MP rear, 5MP front"
+            },
+            {
+              "label": "Weight",
+              "value": "510 g (Wi-Fi model)"
+            }
+          ],
+          "description": "A budget 11-inch Redmi tablet with a 2.5K 90Hz screen, quad speakers and Dolby Atmos. It runs on a Helio G100 Ultra chip with a 9,000 mAh battery.",
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Redmi_Pad_Pro.jpg?width=800",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Redmi_Pad_Pro.jpg",
+            "license": "Free licence (see file page)",
+            "author": "See file page",
+            "exact_model": false,
+            "caption": "Redmi Pad Pro (related Redmi tablet)"
+          },
+          "notes": "Launch price, June 2025, for the Wi-Fi 4GB + 128GB base model.",
+          "verification": "search-unchecked"
+        },
+        {
+          "id": "tablets-lenovo-idea-tab-pro-8-128",
+          "name": "Lenovo Idea Tab Pro 8GB + 128GB",
+          "brand": "Lenovo",
+          "mrp_inr": 27999,
+          "price_inr": 27999,
+          "price_source_name": "Business Today",
+          "price_source_url": "https://www.businesstoday.in/amp/technology/news/story/lenovo-idea-tab-pro-launched-with-mediatek-dimensity-8300-ai-features-for-rs27999-468337-2025-03-18",
+          "price_source_quote": "Lenovo Idea Tab Pro launched with MediaTek Dimensity 8300, AI features for ₹27,999",
+          "specs": [
+            {
+              "label": "Processor",
+              "value": "MediaTek Dimensity 8300"
+            },
+            {
+              "label": "Display",
+              "value": "12.7-inch 2944x1840 LCD, 144Hz"
+            },
+            {
+              "label": "Memory",
+              "value": "8GB RAM + 128GB"
+            },
+            {
+              "label": "Battery",
+              "value": "10,200 mAh, 45W charging"
+            },
+            {
+              "label": "Cameras",
+              "value": "13MP rear, 8MP front"
+            }
+          ],
+          "description": "A large-screen Lenovo tablet with a 12.7-inch 144Hz display, quad JBL speakers and a Dimensity 8300 chip. It has a 10,200 mAh battery.",
+          "image": {
+            "url": "",
+            "page_url": "",
+            "license": "",
+            "author": "",
+            "exact_model": false,
+            "caption": ""
+          },
+          "notes": "Launch price, March 2025. 12GB + 256GB is Rs 30,999. The stylus and keyboard are sold separately.",
+          "verification": "search-unchecked"
+        }
+      ]
+    },
+    {
+      "slug": "televisions",
+      "name": "Televisions",
+      "tagline": "Smart TVs from 32 to 75 inches.",
+      "products": []
+    },
+    {
+      "slug": "audio",
+      "name": "Audio",
+      "tagline": "Headphones, earbuds and Bluetooth speakers.",
+      "products": []
+    },
+    {
+      "slug": "wearables",
+      "name": "Smartwatches & Wearables",
+      "tagline": "Smartwatches and fitness bands.",
+      "products": []
+    },
+    {
+      "slug": "cameras",
+      "name": "Cameras",
+      "tagline": "Mirrorless, action and compact cameras.",
+      "products": []
+    },
+    {
+      "slug": "gaming",
+      "name": "Gaming",
+      "tagline": "Consoles, handhelds and controllers.",
+      "products": []
+    },
+    {
+      "slug": "kitchen-appliances",
+      "name": "Kitchen Appliances",
+      "tagline": "Mixers, air fryers, microwaves and kettles.",
+      "products": []
+    },
+    {
+      "slug": "footwear",
+      "name": "Footwear",
+      "tagline": "Sneakers and running shoes from the big brands.",
+      "products": []
+    }
   ]
 }

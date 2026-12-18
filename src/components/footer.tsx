@@ -10,8 +10,8 @@ export function Footer() {
             shop<span className="text-accent">kart</span>
           </p>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft">
-            Shopkart is a demo store. Prices are taken from the cited Indian sources as of{" "}
-            {formatAsOf(CATALOG_AS_OF)} and may have changed. Orders placed here are not real and
+            Shopkart is a demo store. Prices come from search results citing Indian sources,
+            collected on {formatAsOf(CATALOG_AS_OF)}, and may have changed. Orders placed here are not real and
             nothing is charged.
           </p>
         </div>

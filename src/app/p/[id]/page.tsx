@@ -52,6 +52,7 @@ export default async function ProductPage(props: PageProps<"/p/[id]">) {
               className="h-full w-full"
             />
           </div>
+          {product.image.url ? (
           <figcaption className="mt-3 text-xs leading-relaxed text-muted">
             {!product.image.exact_model && (
               <span className="font-medium text-ink-soft">Representative photo: </span>
@@ -67,6 +68,11 @@ export default async function ProductPage(props: PageProps<"/p/[id]">) {
             </a>
             .
           </figcaption>
+          ) : (
+            <figcaption className="mt-3 text-xs text-muted">
+              No freely licensed photo of this product was found.
+            </figcaption>
+          )}
         </figure>
 
         <div>
@@ -88,8 +94,20 @@ export default async function ProductPage(props: PageProps<"/p/[id]">) {
                 {product.price_source_name}
                 <ExternalIcon size={13} />
               </a>
-              , checked {formatAsOf(CATALOG_AS_OF)}. Inclusive of all taxes.
+              , {formatAsOf(CATALOG_AS_OF)}. Inclusive of all taxes.
             </p>
+            {product.verification === "search" && (
+              <p className="mt-1 text-sm text-muted">
+                Taken from a search result for this source and confirmed by a second, independent
+                search. Not checked on the page itself, so confirm before relying on it.
+              </p>
+            )}
+            {product.verification === "search-unchecked" && (
+              <p className="mt-1 text-sm text-muted">
+                Taken from a search result for this source. Not yet confirmed by a second search or
+                on the page itself, so confirm before relying on it.
+              </p>
+            )}
             {product.notes && <p className="mt-1 text-sm text-muted">{product.notes}</p>}
           </div>
 

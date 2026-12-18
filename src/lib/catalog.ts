@@ -24,6 +24,11 @@ export type Product = {
   description: string;
   image: ProductImage;
   notes?: string;
+  /**
+   * "search": price and specs taken from cited search results and confirmed by a second, independent search.
+   * "search-unchecked": taken from cited search results; the second search has not run yet.
+   */
+  verification?: "search" | "search-unchecked";
   category: string;
 };
 

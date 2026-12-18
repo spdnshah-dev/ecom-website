@@ -11,12 +11,15 @@ export default function CreditsPage() {
         Image credits and price sources
       </h1>
       <p className="mt-3 max-w-2xl leading-relaxed text-ink-soft">
-        Product photos are free-licence images from Wikimedia Commons, Unsplash or Pexels and are
-        credited below. Where no free photo of the exact model exists, a representative photo is
-        used and labelled. Prices were read from the linked sources on {formatAsOf(CATALOG_AS_OF)}.
+        Product photos are freely licensed images from Wikimedia Commons, credited below; follow
+        each link for the exact licence and author. Where no free photo of the exact model exists, a
+        representative photo is used and labelled. Prices come from search results citing the
+        linked sources, collected on {formatAsOf(CATALOG_AS_OF)}, and were not read on the pages
+        themselves. Each product page says whether its price has also been confirmed by a second,
+        independent search.
       </p>
 
-      {categories.map((c) => (
+      {categories.filter((c) => c.products.length > 0).map((c) => (
         <section key={c.slug} className="mt-12" aria-labelledby={`cr-${c.slug}`}>
           <h2 id={`cr-${c.slug}`} className="border-b border-line pb-2 text-xl font-semibold text-ink">
             {c.name}
@@ -38,6 +41,7 @@ export default function CreditsPage() {
                     {p.price_source_name}
                   </a>
                 </span>
+                {p.image.url ? (
                 <span className="text-ink-soft">
                   {p.image.exact_model ? "" : "Representative · "}
                   {p.image.author} ·{" "}
@@ -50,6 +54,9 @@ export default function CreditsPage() {
                     {p.image.license}
                   </a>
                 </span>
+                ) : (
+                  <span className="text-muted">No free photo found</span>
+                )}
               </li>
             ))}
           </ul>

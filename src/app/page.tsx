@@ -20,10 +20,11 @@ export default function Home() {
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <section className="pb-12 pt-10 sm:pt-16">
         <h1 className="max-w-3xl text-4xl font-semibold leading-[1.1] tracking-[-0.02em] text-ink sm:text-[56px]">
-          {allProducts.length} real products across {categories.length} categories.
+          {allProducts.length} real products across{" "}
+          {categories.filter((c) => c.products.length > 0).length} categories.
         </h1>
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-soft">
-          Every price links to the Indian source it came from, checked on{" "}
+          Every price links to the Indian source it was cited from, collected on{" "}
           {formatAsOf(CATALOG_AS_OF)}. Browse, compare specs and build a cart.
         </p>
       </section>
@@ -42,17 +43,21 @@ export default function Home() {
                   className="group flex h-full flex-col rounded-lg bg-surface p-4 transition-colors hover:bg-white focus-visible:bg-white"
                 >
                   <div className="aspect-[4/3] overflow-hidden">
-                    {cover && (
+                    {cover ? (
                       <ProductImage
                         src={cover.image.url}
                         alt=""
                         priority={i < 5}
                         className="h-full w-full transition-transform duration-200 group-hover:scale-[1.04]"
                       />
+                    ) : (
+                      <div className="h-full w-full rounded-md bg-canvas" />
                     )}
                   </div>
                   <p className="mt-3 font-medium text-ink group-hover:text-accent">{c.name}</p>
-                  <p className="text-sm text-muted">{c.products.length} products</p>
+                  <p className="text-sm text-muted">
+                    {c.products.length ? `${c.products.length} products` : "Coming soon"}
+                  </p>
                 </Link>
               </li>
             );
@@ -70,7 +75,7 @@ export default function Home() {
         </section>
       )}
 
-      {categories.map((c) => (
+      {categories.filter((c) => c.products.length > 0).map((c) => (
         <section key={c.slug} aria-labelledby={`row-${c.slug}`} className="mt-20">
           <SectionHead
             id={`row-${c.slug}`}

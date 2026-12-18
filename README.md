@@ -24,7 +24,7 @@ All products live in `src/data/catalog.json`. Each product records:
 
 No data is taken from Flipkart.
 
-**Status:** the catalogue is not filled yet. Verifying prices and image licences needs network access to the source sites, which the build session did not have. `next build` fails until each category has at least one product, because Cache Components requires `generateStaticParams` to return results.
+**Status:** mobiles, laptops and tablets have 12 products each, sourced from search results (marked on each page as not yet cross-checked). The other 7 categories show "coming soon" until their research is added.
 
 ## Develop
 

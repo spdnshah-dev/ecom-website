@@ -10,9 +10,8 @@ type Props = {
 };
 
 /**
- * Product photos are hot-linked from free-licence sources (Wikimedia Commons,
- * Unsplash, Pexels). If a source is unreachable we show a neutral tile
- * instead of a broken-image icon.
+ * Product photos are hot-linked from Wikimedia Commons. If a photo is missing
+ * or unreachable we show a neutral tile instead of a broken-image icon.
  */
 export function ProductImage({ src, alt, className = "", priority }: Props) {
   const [failed, setFailed] = useState(false);
@@ -29,10 +28,10 @@ export function ProductImage({ src, alt, className = "", priority }: Props) {
     return (
       <div
         role="img"
-        aria-label={`${alt} (image unavailable)`}
+        aria-label={`${alt} (no photo)`}
         className={`flex items-center justify-center bg-canvas text-xs text-muted ${className}`}
       >
-        Image unavailable
+        {src ? "Photo unavailable" : "No photo"}
       </div>
     );
   }

@@ -53,10 +53,13 @@ const raw = catalog as RawCatalog;
 
 export const CATALOG_AS_OF = raw.asOf;
 
-export const categories: Category[] = raw.categories.map((c) => ({
-  ...c,
-  products: c.products.map((p) => ({ ...p, category: c.slug })),
-}));
+// Categories without products are kept in catalog.json but not shown on the site.
+export const categories: Category[] = raw.categories
+  .filter((c) => c.products.length > 0)
+  .map((c) => ({
+    ...c,
+    products: c.products.map((p) => ({ ...p, category: c.slug })),
+  }));
 
 export const allProducts: Product[] = categories.flatMap((c) => c.products);
 

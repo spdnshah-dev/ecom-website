@@ -24,7 +24,7 @@ All products live in `src/data/catalog.json`. Each product records:
 
 No data is taken from Flipkart.
 
-**Status:** mobiles, laptops and tablets have 12 products each, sourced from search results (marked on each page as not yet cross-checked). The other 7 categories show "coming soon" until their research is added.
+**Status:** the live catalogue covers mobiles, laptops and tablets, 12 products each, sourced from search results and marked on each page as not cross-checked. The other 7 categories are kept in `catalog.json` with no products and are hidden from the site until products are added.
 
 ## Develop
 
